@@ -1,0 +1,3 @@
+[submodule "submodules/shared-utils"]
+	path = submodules/shared-utils
+	url = https://github.com/schickling-test/multi-repo-shared-utils.git

@@ -1,0 +1,12 @@
+# Mode B: Linked development via submodule
+# shared-utils packages are part of this workspace
+
+packages:
+  - 'submodules/shared-utils/packages/**'
+
+catalog:
+  effect: 3.19.14
+  '@effect/platform': 0.94.1
+  typescript: 5.9.3
+  vitest: 4.0.16
+  '@types/node': 25.0.3

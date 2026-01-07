@@ -1,0 +1,25 @@
+{
+  "name": "consumer-linked",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:linked": "bun scripts/install.ts",
+    "dev": "bun run src/main.ts",
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "@test/utils": "workspace:*",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "typescript": "catalog:",
+    "@types/node": "catalog:"
+  },
+  "catalog": {
+    "effect": "3.19.14",
+    "@effect/platform": "0.94.1",
+    "typescript": "5.9.3",
+    "vitest": "4.0.16",
+    "@types/node": "25.0.3"
+  }
+}
